@@ -1,17 +1,72 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Work | Behind The Screen</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script>document.documentElement.className='js';try{if(sessionStorage.getItem('seen'))document.documentElement.className+=' seen'}catch(e){}</script></head><body>
-<div id="loader"><p>Loading...</p><p>Welcome ...</p><p>Welcome to <b>Behind The Screen</b></p><i></i></div>
-<header id="nav"><a class="logo" href="index.html">behind<span>the</span>screen</a>
-<button id="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
-<nav><a href="index.html">Home</a><a href="work.html" class="on">Work</a>
-<div class="drop"><a href="services.html">Services ▾</a><div><a href="pre-production.html">Pre-Production</a><a href="production.html">Production</a><a href="post-production.html">Post-Production</a><a href="equipment.html">Equipment</a><a href="locations.html">Locations</a><a href="consulting.html">Consulting</a></div></div>
-<a href="about.html">About Us</a><a href="blogs.html">Blogs</a><a class="btn red" href="contact.html">Contact Us</a></nav></header>
-<main><section class="hero small" style="--img:url('https://images.unsplash.com/photo-1533928298208-27ff66555d8d?auto=format&fit=crop&w=1600&q=80')"><div><h1>The work says <span>it all.</span></h1><p>Sample projects, to be replaced with real ones.</p></div></section><section><div class="filters"><button data-f="all">all</button><button data-f="tv">tv</button><button data-f="commercial">commercial</button><button data-f="event">event</button><button data-f="campaign">campaign</button><button data-f="fixing">fixing</button></div><div class="grid"><article class="tile" data-c="tv"><img src="https://images.unsplash.com/photo-1525253086316-d0c936c814f8?auto=format&fit=crop&w=800&q=80" alt="Sample TV spot"><em>tv</em><h3>Sample TV spot</h3></article><article class="tile" data-c="commercial"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="Sample commercial"><em>commercial</em><h3>Sample commercial</h3></article><article class="tile" data-c="event"><img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80" alt="Sample event film"><em>event</em><h3>Sample event film</h3></article><article class="tile" data-c="campaign"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="Sample campaign"><em>campaign</em><h3>Sample campaign</h3></article><article class="tile" data-c="fixing"><img src="https://images.unsplash.com/photo-1533928298208-27ff66555d8d?auto=format&fit=crop&w=800&q=80" alt="Sample film fixing"><em>fixing</em><h3>Sample film fixing</h3></article><article class="tile" data-c="commercial"><img src="https://images.unsplash.com/photo-1515621061946-eff1c2a352bd?auto=format&fit=crop&w=800&q=80" alt="Sample product film"><em>commercial</em><h3>Sample product film</h3></article></div></section><section class="statement r"><h2>Lights.<br><span>Camera.</span></h2><a class="btn red" href="contact.html">Contact Us</a></section></main>
-<footer><div class="info"><a href="tel:+251900000000">+251 900 000 000</a><a href="mailto:hello@example.com">hello@example.com</a><span>Addis Ababa, Ethiopia</span></div>
-<div class="info"><a href="index.html">Home</a><a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
-<a class="logo" href="index.html">behind<span>the</span>screen</a><h2>Bringing your story from script to screen.</h2><small>© 2026 Behind The Screen. All rights reserved.</small></footer>
-<script src="main.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="The Behind The Screen portfolio is being prepared. Explore the production support services or start a project conversation.">
+  <title>Selected work | Behind The Screen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  
+    <header class="site-header" id="site-header">
+      <a class="brand" href="index.html" aria-label="Behind The Screen home">
+        <span class="brand__symbol" aria-hidden="true">B<span>.</span></span>
+        <span class="brand__name">BEHIND THE SCREEN</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation">
+        <span class="menu-toggle__label">MENU</span><span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link is-active" href="work.html" aria-current="page">Work</a>
+        <div class="nav-dropdown">
+          <a class="nav-link" href="services.html">Services</a>
+          <div class="nav-dropdown__menu">
+            <a href="pre-production.html">Pre-production</a>
+            <a href="production.html">Production</a>
+            <a href="post-production.html">Post-production</a>
+            <a href="equipment.html">Equipment</a>
+            <a href="locations.html">Locations</a>
+            <a href="consulting.html">Consulting</a>
+          </div>
+        </div>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="blogs.html">Field notes</a>
+        <a class="nav-cta" href="contact.html">Start a project <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+  <main id="main">
+<section class="hero hero--inner" style="--hero-image:url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=2200&q=90')">
+  <div class="hero__content wrap"><p class="eyebrow"><span class="eyebrow__line"></span> SELECTED WORK</p><h1>The work<br>will <em>speak.</em></h1><p class="hero__lead">A good portfolio should show real projects, real collaborators and the part we played in bringing them together.</p></div>
+  <div class="hero__foot wrap"><span>PORTFOLIO</span><span>BEHIND THE SCREEN</span><a href="#portfolio">WHAT'S NEXT ↓</a></div>
+</section>
+<section class="section" id="portfolio"><div class="wrap"><div class="portfolio-note"><p class="eyebrow eyebrow--dark"><span class="eyebrow__line"></span> PORTFOLIO IN PROGRESS</p><h2>Real projects.<br><em>No filler.</em></h2><p>We are preparing a selected portfolio for this space. Rather than present stock photography or made-up project names as completed client work, we will publish projects when the details and permissions are ready.</p><p>In the meantime, tell us what you are planning. We can talk through the production requirements and the support that may be useful.</p><a class="button button--red" href="contact.html">Discuss a project <span aria-hidden="true">↗</span></a></div></div></section>
+<section class="section section--dark"><div class="wrap process-banner"><p class="eyebrow"><span class="eyebrow__line"></span> HAVE A PROJECT TO SHARE?</p><h2>Let's put the<br><em>pieces together.</em></h2><a class="button button--light" href="contact.html">Start a conversation <span aria-hidden="true">↗</span></a></div></section></main>
+  
+  <footer class="site-footer">
+    <div class="footer-cta">
+      <p class="eyebrow"><span class="eyebrow__line"></span> HAVE A PRODUCTION IN MIND?</p>
+      <h2>Let's get the<br><em>story moving.</em></h2>
+      <a class="button button--light" href="contact.html">Start a conversation <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="footer-bottom">
+      <a class="brand brand--footer" href="index.html" aria-label="Behind The Screen home">
+        <span class="brand__symbol" aria-hidden="true">B<span>.</span></span>
+        <span class="brand__name">BEHIND THE SCREEN</span>
+      </a>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="blogs.html">Field notes</a><a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-location">FILM PRODUCTION SUPPORT · ETHIOPIA</p>
+      <small>© <span data-year>2026</span> Behind The Screen. All rights reserved.</small>
+    </div>
+  </footer>
+</body>
+</html>
