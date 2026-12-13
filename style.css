@@ -432,3 +432,31 @@ footer h2,footer .logo{color:#fff}
 @media(prefers-reduced-motion:reduce){
   main>section:not(.hero){background-attachment:scroll}
 }
+
+
+/* Portfolio-led leadership and work layouts */
+.leadership-section{
+  display:grid;grid-template-columns:1.3fr .7fr;gap:8vw;align-items:center;
+  background:linear-gradient(135deg,rgba(255,255,255,.09),rgba(255,255,255,.025));
+  border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12);
+}
+.leadership-copy{max-width:780px}
+.leadership-copy h2{font-size:clamp(58px,9vw,120px);margin:0 0 22px}
+.leadership-copy h2 span,.portfolio-note h2 span{color:var(--red)}
+.leadership-copy p:not(.tag){max-width:720px;color:rgba(255,255,255,.76);margin:0 0 16px}
+.leadership-copy .lead{font-size:20px;color:#fff!important;font-weight:600}
+.leadership-note{display:grid;gap:14px;padding:32px;border:1px solid rgba(255,255,255,.28);border-radius:24px;background:linear-gradient(135deg,rgba(255,255,255,.19),rgba(255,255,255,.035));backdrop-filter:blur(20px) saturate(170%);box-shadow:0 24px 70px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.38);transform:rotate(2deg)}
+.leadership-note span{font:clamp(25px,3vw,42px) 'Bebas Neue',sans-serif;letter-spacing:2px;color:#fff}
+.leadership-note span:last-child{font:600 11px 'DM Sans',sans-serif;letter-spacing:2px;color:var(--red);margin-top:12px}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding-top:20px!important}
+.portfolio-card{min-height:290px;padding:28px;border:1px solid rgba(255,255,255,.17);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.035));backdrop-filter:blur(18px) saturate(155%);box-shadow:0 16px 40px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.24);transition:transform .3s,border-color .3s}
+.portfolio-card:hover{transform:translateY(-6px);border-color:rgba(255,255,255,.42)}
+.portfolio-card>span{display:block;color:var(--red);font-size:10px;font-weight:600;letter-spacing:1.7px;line-height:1.5;margin-bottom:20px}
+.portfolio-card h3{font-size:clamp(26px,3vw,38px);margin-bottom:10px;color:#fff}
+.portfolio-card p{font-size:13px;color:rgba(255,255,255,.72);line-height:1.7}
+.portfolio-card .role{font-weight:600;color:rgba(255,255,255,.94);margin-bottom:12px}
+.portfolio-note{margin:40px 6vw 80px;padding:clamp(30px,6vw,70px);border-radius:24px;border:1px solid rgba(255,255,255,.2);background:linear-gradient(120deg,rgba(255,255,255,.13),rgba(255,255,255,.025));backdrop-filter:blur(18px)}
+.portfolio-note h2{font-size:clamp(42px,7vw,88px);margin:0 0 20px}
+.portfolio-note>p:last-child{max-width:760px;color:rgba(255,255,255,.72)}
+@media(max-width:900px){.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.leadership-section{grid-template-columns:1fr}.leadership-note{max-width:520px}}
+@media(max-width:560px){.portfolio-grid{grid-template-columns:1fr}.portfolio-card{min-height:0}.leadership-note{transform:none}}
