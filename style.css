@@ -670,3 +670,21 @@ footer{background:rgba(4,6,10,.82);border-top:1px solid rgba(255,255,255,.16)}
 .portfolio-contact-sheets img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#080a0f;border:1px solid rgba(255,255,255,.22);border-radius:12px}
 @media(max-width:900px){.work-poster-grid.portfolio-image-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.portfolio-contact-sheets{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.work-poster-grid.portfolio-image-grid,.portfolio-contact-sheets{grid-template-columns:1fr}.home-project-grid{grid-template-columns:1fr}.home-project{min-height:150px}}
+
+
+/* Service-page imagery: crop real portfolio frames from the contact sheet.
+   Each service uses a distinct frame; no unrelated stock or puppy imagery. */
+.service-hero:before{
+  background-image:linear-gradient(90deg,rgba(4,6,10,.88),rgba(4,6,10,.42)),var(--img)!important;
+  background-size:100% 100%,300% 300%!important;
+  background-repeat:no-repeat!important;
+}
+.service-overview:before{background-position:center,0% 0%!important}
+.service-pre:before{background-position:center,50% 0%!important}
+.service-production:before{background-position:center,100% 0%!important}
+.service-post:before{background-position:center,0% 50%!important}
+.service-equipment:before{background-position:center,100% 50%!important}
+.service-locations:before{background-position:center,100% 0%!important}
+.service-consulting:before{background-position:center,100% 100%!important}
+.service-hero{min-height:58vh!important}
+@media(max-width:650px){.service-hero{min-height:48vh!important}}
